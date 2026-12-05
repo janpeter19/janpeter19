@@ -12,6 +12,8 @@ No installation needed!
    [announcements](https://medium.com/google-colab) and the technical
    [release-notes](https://colab.research.google.com/notebooks/relnotes.ipynb).
 
+  **Note 2026-12-04** Now <code>simu('cont')</code> works for all applications with latest update **OMSimulator 3.0.0.post241** and latest pre-release **FMU_explore v1.2.10**.
+ 
   **Note 2026-11-25**
 All applications now run with the latest **OMSimulator 3.0.0.post218** and the latest pre-release **FMU_explore v1.2.9**. Now remains to implement <code>simu('cont')</code> that is the next step.
 
