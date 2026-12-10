@@ -12,6 +12,8 @@ No installation needed!
    [announcements](https://medium.com/google-colab) and the technical
    [release-notes](https://colab.research.google.com/notebooks/relnotes.ipynb).
 
+  **Note 2026-12-10** Now major update **FMU_explore v1.3.0** is released. The applications will be updated in the coming days.
+
   **Note 2026-12-04** Now <code>simu('cont')</code> works for all applications with latest update **OMSimulator 3.0.0.post241** and latest pre-release **FMU_explore v1.2.10**.
  
   **Note 2026-11-25**
