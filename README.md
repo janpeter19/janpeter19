@@ -12,6 +12,9 @@ No installation needed!
    [announcements](https://medium.com/google-colab) and the technical
    [release-notes](https://colab.research.google.com/notebooks/relnotes.ipynb).
 
+  **Note 2026-12-29** Small update **FMU_explore v1.3.1**. Just fixed issue #1
+concerning <code>model_get()</code> for notebooks using <code>FMPy</code>, and all of them now updated.
+
   **Note 2026-12-10** Now major update **FMU_explore v1.3.0** is released. The applications will be updated in the coming days.
 
    Earlier notes you find [here](https://github.com/janpeter19/References/blob/main/Notes.md).
